@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://github.com/HARDIK-31">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/dark_mode.svg?v=2">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/light_mode.svg?v=2">
-      <img alt="Hardik Patel — Terminal Profile with Avatar Portrait and Live GitHub Stats" src="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/dark_mode.svg?v=2" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/dark_mode.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/light_mode.svg?v=3">
+      <img alt="Hardik Patel — Terminal Profile with Avatar Portrait and Live GitHub Stats" src="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/dark_mode.svg?v=3" width="100%">
     </picture>
   </a>
 </div>
@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://github.com/HARDIK-31?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-38-2ea44f?style=flat-square&logo=github&logoColor=white" alt="Public Repositories" /></a>
   <a href="https://github.com/HARDIK-31?tab=followers"><img src="https://img.shields.io/github/followers/HARDIK-31?label=Followers&style=flat-square&color=0969da" alt="GitHub Followers" /></a>
-  <a href="https://linkedin.com/in/hardik-patel-31"><img src="https://img.shields.io/badge/LinkedIn-hardik--patel--31-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/hardikp31/"><img src="https://img.shields.io/badge/LinkedIn-hardikp31-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hardikpatel2015.ph@gmail.com"><img src="https://img.shields.io/badge/Email-hardikpatel2015.ph%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -27,7 +27,7 @@
 
 I'm **Hardik Patel**, a full-stack engineer based in **Ahmedabad, Gujarat, India**. I enjoy turning complex product requirements into fast, cleanly structured, and maintainable software — from PostgreSQL schemas and NestJS services to crisp Next.js interfaces.
 
-- **Currently building:** **ArenaRack** — a production multi-tenant SaaS monorepo (NestJS, Prisma, PostgreSQL, Redis, Next.js & Turborepo) *(private)*
+- **Currently building:** Scalable multi-tenant SaaS platforms with NestJS, Prisma, PostgreSQL, Redis, Next.js & Turborepo
 - **AI & tooling:** Creating Model Context Protocol (MCP) servers and agentic documentation workflows
 - **Engineering focus:** Strict TypeScript, tenant-safe RBAC, modular Clean Architecture, reliable CI/CD, and zero-clutter UX
 - **Ask me about:** TypeScript, NestJS, Next.js App Router, Prisma ORM, PostgreSQL, Redis/BullMQ, and Chrome Extensions
@@ -102,9 +102,9 @@ I'm **Hardik Patel**, a full-stack engineer based in **Ahmedabad, Gujarat, India
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/activity_dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/activity_light.svg?v=2">
-    <img alt="Hardik Patel's 52-Week GitHub Contribution Heatmap" src="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/activity_dark.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/activity_dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/activity_light.svg?v=3">
+    <img alt="Hardik Patel's 52-Week GitHub Contribution Heatmap" src="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/activity_dark.svg?v=3" width="100%">
   </picture>
 </div>
 

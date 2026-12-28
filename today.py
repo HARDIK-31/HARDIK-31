@@ -88,23 +88,16 @@ query($login: String!) {
     createdAt
     followers { totalCount }
     following { totalCount }
-    publicRepos: repositories(privacy: PUBLIC, ownerAffiliations: [OWNER]) { totalCount }
-    ownedRepos: repositories(first: 100, ownerAffiliations: [OWNER]) {
+    publicRepos: repositories(first: 100, privacy: PUBLIC, ownerAffiliations: [OWNER]) {
       totalCount
       nodes {
-        isPrivate
         stargazerCount
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name color } }
         }
       }
     }
-    allRepos: repositories(ownerAffiliations: [OWNER, COLLABORATOR, ORGANIZATION_MEMBER]) { totalCount }
     contributionsCollection {
-      totalCommitContributions
-      totalPullRequestContributions
-      totalIssueContributions
-      restrictedContributionsCount
       contributionCalendar {
         totalContributions
         weeks {
@@ -162,16 +155,13 @@ def query_graphql(login: str) -> dict:
 
 
 def normalize_stats(user: dict) -> dict:
-    owned_nodes = user["ownedRepos"]["nodes"]
-    repos_owned = user["ownedRepos"]["totalCount"]
+    public_nodes = user["publicRepos"]["nodes"]
     repos_public = user["publicRepos"]["totalCount"]
-    repos_private = max(0, repos_owned - repos_public)
-    repos_all = max(user["allRepos"]["totalCount"], repos_owned)
-    stars = sum(n["stargazerCount"] for n in owned_nodes)
+    stars = sum(n["stargazerCount"] for n in public_nodes)
 
     lang_bytes: dict[str, int] = defaultdict(int)
     lang_colors: dict[str, str] = {}
-    for repo in owned_nodes:
+    for repo in public_nodes:
         for edge in (repo.get("languages") or {}).get("edges", []):
             name = edge["node"]["name"]
             lang_bytes[name] += edge["size"]
@@ -193,10 +183,7 @@ def normalize_stats(user: dict) -> dict:
         "updated_at": datetime.date.today().isoformat(),
         "followers": user["followers"]["totalCount"],
         "following": user["following"]["totalCount"],
-        "repos_owned": repos_owned,
         "repos_public": repos_public,
-        "repos_private": repos_private,
-        "repos_all": repos_all,
         "stars": stars,
         "contributions_1y": cal["totalContributions"],
         "top_langs": top_langs,
@@ -212,9 +199,8 @@ def load_stats() -> dict:
             CACHE_DIR.mkdir(parents=True, exist_ok=True)
             STATS_CACHE_PATH.write_text(json.dumps(stats, indent=2), encoding="utf-8")
             print(
-                f"Fetched live stats: {stats['repos_owned']} owned "
-                f"({stats['repos_public']} public), {stats['stars']} stars, "
-                f"{stats['contributions_1y']:,} contributions (1y)."
+                f"Fetched live stats: {stats['repos_public']} public repos, "
+                f"{stats['stars']} stars, {stats['contributions_1y']:,} contributions (1y)."
             )
             return stats
         except Exception as exc:
@@ -324,10 +310,10 @@ def render_profile_svg(stats: dict, portrait: dict, mode: str) -> str:
         ("Focus", "Multi-Tenant SaaS · MCP · Turborepo"),
     ]
     stat_rows = [
-        ("Repositories", f"{stats['repos_owned']} owned ({stats['repos_public']} public · {stats['repos_private']} private)"),
+        ("Repositories", f"{stats['repos_public']} public"),
         ("Contributions", f"{stats['contributions_1y']:,} (last 12 months)"),
-        ("Community", f"{stats['stars']} stars · {stats['followers']} followers · {stats['following']} following"),
-        ("Accessible", f"{stats['repos_all']} total repositories"),
+        ("Stars", f"{stats['stars']} (public repos)"),
+        ("Community", f"{stats['followers']} followers · {stats['following']} following"),
     ]
 
     bar_y = 390
@@ -345,10 +331,9 @@ def render_profile_svg(stats: dict, portrait: dict, mode: str) -> str:
         f'  <circle cx="22" cy="19" r="5.5" fill="#ff5f56"/>',
         f'  <circle cx="40" cy="19" r="5.5" fill="#ffbd2e"/>',
         f'  <circle cx="58" cy="19" r="5.5" fill="#27c93f"/>',
-        f'  <text x="{W/2:.0f}" y="23" text-anchor="middle" font-family="{FONT_STACK}" font-size="12" fill="{t["muted"]}">hardik@arenarack — fastfetch</text>',
         render_portrait_group(portrait, panel_x, panel_y, panel_w, panel_h, t),
         f'  <g font-family="{FONT_STACK}">',
-        f'    <text x="{rx}" y="76" font-size="16" font-weight="700" fill="{t["prompt"]}">hardik<tspan fill="{t["muted"]}">@</tspan><tspan fill="{t["accent"]}">github</tspan></text>',
+        f'    <text x="{rx}" y="76" font-size="16" font-weight="700" fill="{t["prompt"]}">{esc(USER_NAME)}</text>',
         f'    <text x="{rx + rw}" y="76" text-anchor="end" font-size="11.5" fill="{t["subtle"]}">updated {esc(stats["updated_at"])}</text>',
         f'    <line x1="{rx}" y1="86" x2="{rx + rw}" y2="86" stroke="{t["divider"]}" stroke-width="1.2"/>',
     ]
@@ -375,7 +360,7 @@ def render_profile_svg(stats: dict, portrait: dict, mode: str) -> str:
 
     # Top Languages stacked bar (real byte percentages from GraphQL)
     langs = stats.get("top_langs", [])
-    parts.append(f'    <text x="{rx}" y="{bar_y - 10}" font-size="11.5" font-weight="600" fill="{t["muted"]}">Top Languages (by code bytes across owned repos)</text>')
+    parts.append(f'    <text x="{rx}" y="{bar_y - 10}" font-size="11.5" font-weight="600" fill="{t["muted"]}">Top Languages (by code bytes across public repos)</text>')
     parts.append(f'    <rect x="{rx}" y="{bar_y}" width="{rw}" height="10" rx="5" fill="{t["track"]}"/>')
     parts.append(f'    <g clip-path="url(#langBarClip)">')
     bx = float(rx)
