@@ -115,7 +115,7 @@ I'm **Hardik Patel**, a full-stack engineer based in **Ahmedabad, Gujarat, India
   </tr>
 </table>
 
-<sub>Also exploring: <a href="https://github.com/HARDIK-31/quality-Inspection-tracker">quality-Inspection-tracker</a> · <a href="https://github.com/HARDIK-31/py-pdf-generator">py-pdf-generator</a> · <a href="https://github.com/HARDIK-31/Resume-Builder">Resume-Builder</a> · <a href="https://github.com/HARDIK-31/Velocity-Racer-Game">Velocity-Racer-Game</a></sub>
+<sub>Also exploring: <a href="https://github.com/HARDIK-31/React-JS-Boilerplate">React-JS-Boilerplate</a> ⭐ 1 · <a href="https://github.com/HARDIK-31/quality-Inspection-tracker">quality-Inspection-tracker</a> · <a href="https://github.com/HARDIK-31/Resume-Builder">Resume-Builder</a> · <a href="https://github.com/HARDIK-31/Velocity-Racer-Game">Velocity-Racer-Game</a></sub>
 
 ---
 
