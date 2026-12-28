@@ -129,10 +129,6 @@ I'm **Hardik Patel**, a full-stack engineer based in **Ahmedabad, Gujarat, India
   </picture>
 </div>
 
-<p align="center">
-  <sub>Stats &amp; heatmap are auto-generated daily by <a href="https://github.com/HARDIK-31/HARDIK-31/blob/master/today.py"><code>today.py</code></a> via GitHub Actions — zero external stat-card outages.</sub>
-</p>
-
 ---
 
 ### Let's Work Together
