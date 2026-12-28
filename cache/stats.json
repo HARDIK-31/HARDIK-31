@@ -2,37 +2,37 @@
   "updated_at": "2026-12-28",
   "followers": 2,
   "following": 8,
-  "repos_owned": 60,
+  "repos_owned": 38,
   "repos_public": 38,
-  "repos_private": 22,
-  "repos_all": 68,
-  "stars": 6,
-  "contributions_1y": 3578,
+  "repos_private": 0,
+  "repos_all": 38,
+  "stars": 3,
+  "contributions_1y": 3579,
   "top_langs": [
     {
       "name": "TypeScript",
-      "pct": 63.5,
+      "pct": 54.9,
       "color": "#3178c6"
     },
     {
+      "name": "SCSS",
+      "pct": 19.7,
+      "color": "#c6538c"
+    },
+    {
       "name": "JavaScript",
-      "pct": 25.0,
+      "pct": 15.6,
       "color": "#f1e05a"
     },
     {
-      "name": "HTML",
-      "pct": 3.4,
-      "color": "#e34c26"
-    },
-    {
       "name": "CSS",
-      "pct": 3.2,
+      "pct": 6.0,
       "color": "#663399"
     },
     {
-      "name": "SCSS",
-      "pct": 2.2,
-      "color": "#c6538c"
+      "name": "HTML",
+      "pct": 2.8,
+      "color": "#e34c26"
     }
   ],
   "weeks": [
@@ -1146,12 +1146,12 @@
         },
         {
           "date": "2026-07-10",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
+          "contributionCount": 1,
+          "contributionLevel": "FIRST_QUARTILE"
         },
         {
           "date": "2026-07-11",
-          "contributionCount": 11,
+          "contributionCount": 10,
           "contributionLevel": "FIRST_QUARTILE"
         }
       ]
@@ -1591,7 +1591,7 @@
         },
         {
           "date": "2026-09-26",
-          "contributionCount": 1,
+          "contributionCount": 2,
           "contributionLevel": "FIRST_QUARTILE"
         }
       ]
@@ -1601,7 +1601,7 @@
       "contributionDays": [
         {
           "date": "2026-09-27",
-          "contributionCount": 20,
+          "contributionCount": 19,
           "contributionLevel": "FIRST_QUARTILE"
         },
         {
@@ -1831,7 +1831,7 @@
         },
         {
           "date": "2026-11-07",
-          "contributionCount": 22,
+          "contributionCount": 23,
           "contributionLevel": "FIRST_QUARTILE"
         }
       ]
@@ -1841,7 +1841,7 @@
       "contributionDays": [
         {
           "date": "2026-11-08",
-          "contributionCount": 10,
+          "contributionCount": 9,
           "contributionLevel": "FIRST_QUARTILE"
         },
         {
@@ -2096,12 +2096,12 @@
         },
         {
           "date": "2026-12-23",
-          "contributionCount": 41,
+          "contributionCount": 44,
           "contributionLevel": "SECOND_QUARTILE"
         },
         {
           "date": "2026-12-24",
-          "contributionCount": 49,
+          "contributionCount": 46,
           "contributionLevel": "SECOND_QUARTILE"
         },
         {
@@ -2126,7 +2126,7 @@
         },
         {
           "date": "2026-12-28",
-          "contributionCount": 23,
+          "contributionCount": 24,
           "contributionLevel": "FIRST_QUARTILE"
         }
       ]
