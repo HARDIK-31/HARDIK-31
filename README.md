@@ -56,9 +56,9 @@ I'm **Hardik Patel**, a full-stack engineer based in **Ahmedabad, Gujarat, India
     </td>
   </tr>
   <tr>
-    <td><strong>Infra &amp; Tooling</strong></td>
+    <td><strong>Cloud, Infra &amp; Tooling</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=docker,githubactions,git,jest,linux,bash,postman,vscode" alt="Docker, GitHub Actions, Git, Jest, Linux, Bash, Postman, VS Code" />
+      <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,git,jest,linux,bash,postman,vscode" alt="AWS, Azure, Docker, GitHub Actions, Git, Jest, Linux, Bash, Postman, VS Code" />
     </td>
   </tr>
 </table>
