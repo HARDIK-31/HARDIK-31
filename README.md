@@ -1,119 +1,113 @@
-<p align="center">
+<div align="center">
   <a href="https://github.com/HARDIK-31">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/dark_mode.svg">
-      <img alt="Hardik Patel's Terminal Profile" src="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/light_mode.svg" width="985">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/dark_mode.svg?v=2">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/light_mode.svg?v=2">
+      <img alt="Hardik Patel — Terminal Profile with Avatar Portrait and Live GitHub Stats" src="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/dark_mode.svg?v=2" width="100%">
     </picture>
   </a>
+</div>
+
+<br/>
+
+<p align="center">
+  <strong>Full-Stack Software Engineer &amp; Architect</strong> · Building scalable multi-tenant SaaS platforms, clean backend systems &amp; AI developer tooling.
 </p>
 
 <p align="center">
-  <a href="https://github.com/HARDIK-31">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Architect+%26+Software+Engineer+%F0%9F%9A%80;TypeScript+%7C+Node.js+%7C+NestJS+%7C+Next.js;Enterprise+Multi-Tenant+SaaS+%26+Distributed+Systems;Exploring+AI+Tooling+%26+Model+Context+Protocol+(MCP)" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/HARDIK-31"><img src="https://img.shields.io/github/followers/HARDIK-31?label=Followers&style=flat-square&color=blue" alt="GitHub Followers" /></a>
-  <a href="https://github.com/HARDIK-31?tab=repositories"><img src="https://img.shields.io/github/repo-size/HARDIK-31/HARDIK-31?label=Repositories&style=flat-square&color=success" alt="Repositories" /></a>
-  <a href="https://linkedin.com/in/hardik-patel-31"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:hardikpatel2015.ph@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/HARDIK-31?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-38-2ea44f?style=flat-square&logo=github&logoColor=white" alt="Public Repositories" /></a>
+  <a href="https://github.com/HARDIK-31?tab=followers"><img src="https://img.shields.io/github/followers/HARDIK-31?label=Followers&style=flat-square&color=0969da" alt="GitHub Followers" /></a>
+  <a href="https://linkedin.com/in/hardik-patel-31"><img src="https://img.shields.io/badge/LinkedIn-hardik--patel--31-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hardikpatel2015.ph@gmail.com"><img src="https://img.shields.io/badge/Email-hardikpatel2015.ph%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+### About
 
-I am a **Full-Stack Software Engineer & Architect** based in India, specializing in high-performance web applications, resilient backend architectures, and developer-focused tooling. My engineering mindset focuses on clean code, domain-driven design, and building scalable systems with polished, intuitive user interfaces.
+I'm **Hardik Patel**, a full-stack engineer based in **Ahmedabad, Gujarat, India**. I enjoy turning complex product requirements into fast, cleanly structured, and maintainable software — from PostgreSQL schemas and NestJS services to crisp Next.js interfaces.
 
-- 🔭 **Current Focus:** Architecting enterprise multi-tenant SaaS platforms (NestJS + Prisma + Next.js Turborepo monorepos).
-- 🤖 **AI & Developer Tooling:** Building Model Context Protocol (MCP) servers and agentic workflows.
-- ⚡ **Engineering Principles:** Strict typing, bulletproof RBAC & tenancy isolation, structured JSON logging, and modular architecture.
-- 💬 **Ask me about:** TypeScript, NestJS, Next.js App Router, Prisma ORM, Redis caching & queues, PostgreSQL tuning, and Chrome Extensions.
-- 📫 **How to reach me:** [hardikpatel2015.ph@gmail.com](mailto:hardikpatel2015.ph@gmail.com)
+- **Currently building:** **ArenaRack** — a production multi-tenant SaaS monorepo (NestJS, Prisma, PostgreSQL, Redis, Next.js & Turborepo) *(private)*
+- **AI & tooling:** Creating Model Context Protocol (MCP) servers and agentic documentation workflows
+- **Engineering focus:** Strict TypeScript, tenant-safe RBAC, modular Clean Architecture, reliable CI/CD, and zero-clutter UX
+- **Ask me about:** TypeScript, NestJS, Next.js App Router, Prisma ORM, PostgreSQL, Redis/BullMQ, and Chrome Extensions
 
 ---
 
-### 🛠️ Tech Stack & Capabilities
+### Core Stack
 
 <table>
   <tr>
-    <td align="center" width="140"><strong>Languages</strong></td>
+    <td width="150"><strong>Languages</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=ts,js,py,html,css" alt="Languages" />
+      <img src="https://skillicons.dev/icons?i=ts,js,py,html,css" alt="TypeScript, JavaScript, Python, HTML, CSS" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="140"><strong>Backend & APIs</strong></td>
+    <td><strong>Backend &amp; Data</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,prisma" alt="Backend" />
-      &nbsp;<code>REST APIs</code> &nbsp;<code>WebSockets</code> &nbsp;<code>BullMQ</code> &nbsp;<code>JWT / RBAC</code>
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,prisma,postgres,redis,mongodb" alt="Node.js, NestJS, Express, GraphQL, Prisma, PostgreSQL, Redis, MongoDB" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="140"><strong>Frontend & UI</strong></td>
+    <td><strong>Frontend &amp; UI</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,redux,tailwind,sass" alt="Frontend" />
-      &nbsp;<code>RTK Query</code> &nbsp;<code>Radix UI</code> &nbsp;<code>Turborepo</code>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,redux,angular,tailwind,sass" alt="Next.js, React, Redux, Angular, Tailwind CSS, Sass" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="140"><strong>Databases & Caching</strong></td>
+    <td><strong>Infra &amp; Tooling</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb" alt="Databases" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="140"><strong>DevOps & Tooling</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,bash,git,postman,jest" alt="DevOps & Tools" />
-      &nbsp;<code>PM2</code> &nbsp;<code>Nginx</code> &nbsp;<code>ESLint</code>
+      <img src="https://skillicons.dev/icons?i=docker,githubactions,git,jest,linux,bash,postman,vscode" alt="Docker, GitHub Actions, Git, Jest, Linux, Bash, Postman, VS Code" />
     </td>
   </tr>
 </table>
 
 ---
 
-### 🚀 Featured Highlights & Projects
+### Selected Open-Source Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/HARDIK-31/docs-assistant-mcp">Docs Assistant MCP</a></h4>
-      <p>An AI-powered <strong>Model Context Protocol (MCP) server</strong> that empowers developers and AI agents to generate, analyze, search, and maintain project documentation seamlessly.</p>
-      <p><code>TypeScript</code> · <code>MCP SDK</code> · <code>AI Tooling</code></p>
+      <h4><a href="https://github.com/HARDIK-31/docs-assistant-mcp">docs-assistant-mcp</a></h4>
+      <p>AI-powered <strong>Model Context Protocol (MCP)</strong> server that helps developers generate, analyze, search, and maintain project documentation directly inside AI coding assistants.</p>
+      <p><code>TypeScript</code> · <code>MCP</code> · <code>AI Tooling</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🏢 <a href="https://github.com/HARDIK-31/play-hub-monorepo">PlayHub / ArenaRack SaaS</a></h4>
-      <p>Comprehensive enterprise monorepo featuring a <strong>NestJS + Prisma</strong> backend and multiple <strong>Next.js</strong> frontends with multi-tenancy, dynamic reports (PDF/Excel), RBAC, and real-time gaming session tracking.</p>
-      <p><code>Turborepo</code> · <code>NestJS</code> · <code>Next.js</code> · <code>PostgreSQL</code> · <code>Redis</code></p>
+      <h4><a href="https://github.com/HARDIK-31/Whatsapp-Web-Privacy-Shield">Whatsapp-Web-Privacy-Shield</a></h4>
+      <p>React &amp; TypeScript Chrome extension that protects WhatsApp Web conversations by blurring chats, messages, and media until you choose to reveal them.</p>
+      <p><code>TypeScript</code> · <code>React</code> · <code>Chrome Extension</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/HARDIK-31/Whatsapp-Web-Privacy-Shield">WhatsApp Web Privacy Shield</a></h4>
-      <p>A React & TypeScript Chrome extension that protects screen privacy by selectively blurring chats, sensitive media, and contacts until hovered or revealed.</p>
-      <p><code>React</code> · <code>TypeScript</code> · <code>Chrome Extensions API</code></p>
+      <h4><a href="https://github.com/HARDIK-31/users-management-app">users-management-app</a></h4>
+      <p>Responsive User Management dashboard with full CRUD operations, structured around a clean feature-based frontend architecture.</p>
+      <p><code>TypeScript</code> · <code>Dashboard</code> · <code>CRUD</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>📦 <a href="https://github.com/HARDIK-31/Node-TS-Boilerplate">Production Node & TS Boilerplates</a></h4>
-      <p>Developer-ready backend boilerplates featuring modern TypeScript, Docker support, Winston/Pino logging, Swagger API documentation, GraphQL, and Git hooks.</p>
-      <p><code>Node.js</code> · <code>TypeScript</code> · <code>Docker</code> · <code>Swagger</code></p>
+      <h4><a href="https://github.com/HARDIK-31/Node-JS-Boilerplate">Node-JS-Boilerplate</a> ⭐ 1</h4>
+      <p>Production-ready Node.js starter wired with Husky git hooks, ESLint, Winston structured logging, Swagger API docs, and Docker.</p>
+      <p><code>JavaScript</code> · <code>Node.js</code> · <code>Docker</code> · <code>Swagger</code></p>
     </td>
   </tr>
 </table>
 
----
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HARDIK-31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Hardik's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HARDIK-31&theme=tokyonight&hide_border=true" alt="Hardik's Streak Stats" width="48%" />
-</p>
+<sub>Also exploring: <a href="https://github.com/HARDIK-31/quality-Inspection-tracker">quality-Inspection-tracker</a> · <a href="https://github.com/HARDIK-31/py-pdf-generator">py-pdf-generator</a> · <a href="https://github.com/HARDIK-31/Resume-Builder">Resume-Builder</a> · <a href="https://github.com/HARDIK-31/Velocity-Racer-Game">Velocity-Racer-Game</a></sub>
 
 ---
 
+### Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/activity_dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/activity_light.svg?v=2">
+    <img alt="Hardik Patel's 52-Week GitHub Contribution Heatmap" src="https://raw.githubusercontent.com/HARDIK-31/HARDIK-31/master/activity_dark.svg?v=2" width="100%">
+  </picture>
+</div>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,24,30&height=100&section=footer" width="100%"/>
+  <sub>Stats &amp; heatmap are auto-generated daily by <a href="https://github.com/HARDIK-31/HARDIK-31/blob/master/today.py"><code>today.py</code></a> via GitHub Actions — zero external stat-card outages.</sub>
 </p>

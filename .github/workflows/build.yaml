@@ -1,4 +1,5 @@
 name: README build
+
 on:
   push:
     branches:
@@ -8,6 +9,9 @@ on:
     - cron: "0 4 * * *"
   workflow_dispatch:
 
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
 permissions:
   contents: write
 
@@ -16,30 +20,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         with:
           fetch-depth: 1
+
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
-      - name: Configure pip cache
-        uses: actions/cache@v3
-        with:
-          path: ~/.cache/pip
-          key: ${{ runner.os }}-pip-${{ hashFiles('**/cache/requirements.txt') }}
-          restore-keys: ${{ runner.os }}-pip-
-      - name: Install dependencies
-        run: python -m pip install -r cache/requirements.txt
-      - name: Update README SVGs
+          python-version: '3.12'
+
+      - name: Update profile SVGs
         env:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN || secrets.GITHUB_TOKEN }}
           USER_NAME: HARDIK-31
         run: python today.py
+
       - name: Commit and push changes
-        run: |-
-          git add dark_mode.svg light_mode.svg cache/
-          git config --global user.email "github-actions-bot@users.noreply.github.com"
+        run: |
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git config --global user.name "github-actions[bot]"
-          git commit -m "Auto-update profile stats [skip ci]" -a || echo "No changes to commit"
-          git push
+          git add dark_mode.svg light_mode.svg activity_dark.svg activity_light.svg cache/stats.json
+          git diff --cached --quiet || (git commit -m "chore(profile): update live GitHub stats [skip ci]" && git push)
