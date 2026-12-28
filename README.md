@@ -65,6 +65,27 @@ I'm **Hardik Patel**, a full-stack engineer based in **Ahmedabad, Gujarat, India
 
 ---
 
+### What I Build
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Backend &amp; Architecture</strong><br/><br/>
+      Multi-tenant SaaS APIs, strict TypeScript services, RBAC &amp; tenant isolation, PostgreSQL schema design, Prisma ORM, and Redis/queue-backed workflows.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Cloud &amp; DevOps</strong><br/><br/>
+      AWS &amp; Azure deployments, Dockerized services, automated GitHub Actions CI/CD pipelines, Linux scripting, and structured logging.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Frontend &amp; AI Tooling</strong><br/><br/>
+      Responsive Next.js &amp; React interfaces, Angular apps, Chrome extensions, and Model Context Protocol (MCP) servers for developer workflows.
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Selected Open-Source Work
 
 <table>
@@ -110,4 +131,15 @@ I'm **Hardik Patel**, a full-stack engineer based in **Ahmedabad, Gujarat, India
 
 <p align="center">
   <sub>Stats &amp; heatmap are auto-generated daily by <a href="https://github.com/HARDIK-31/HARDIK-31/blob/master/today.py"><code>today.py</code></a> via GitHub Actions — zero external stat-card outages.</sub>
+</p>
+
+---
+
+### Let's Work Together
+
+Open to **full-stack product builds**, **architecture &amp; backend collaborations**, **cloud/DevOps setups**, and **open-source discussions**.
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/hardikp31/"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:hardikpatel2015.ph@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Hardik" /></a>
 </p>
